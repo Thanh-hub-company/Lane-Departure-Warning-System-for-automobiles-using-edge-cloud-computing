@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tesla-Style Smart Blind-Spot Cockpit (Edge-Cloud ITS)</title>
+  <link rel="stylesheet" href="/static/css/style.css?v=20261223a" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <div class="brand-dot"></div>
+      <div>
+        <h1>Smart Blind-Spot Cockpit</h1>
+        <span>Edge–Cloud Offloading (Double Dueling DQN) • Camera YOLOv8n • Hybrid S4 (&lt; 3.0s)</span>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="ctrl-item">Thuật toán
+        <select id="alg">
+          <option value="blindspot_ddqn">Proposed (Double Dueling DQN)</option>
+          <option value="blindspot_queue_aware_DQN">Queue-Aware DQN</option>
+          <option value="nearest_server_with_spillover">Nearest + Spillover</option>
+          <option value="nearest_with_service">Greedy (Cache)</option>
+          <option value="nearest_server">Nearest-Server</option>
+        </select>
+      </div>
+      <div class="ctrl-item">Xe <input id="n_users" type="number" min="4" max="60" value="25" style="width:54px" /></div>
+      <div class="ctrl-item">km/h <input id="velocity" type="number" min="0" max="120" value="50" style="width:56px" /></div>
+      <div class="ctrl-item">RSU(m) <input id="rsu_radius" type="number" min="100" max="500" value="300" style="width:58px" /></div>
+      <div class="ctrl-item">Theo dõi <select id="focus_vehicle"></select></div>
+      <button class="btn gray" onclick="applyConfig()">Reset</button>
+      <button class="btn" onclick="stepOnce()">Step</button>
+      <button class="btn green" id="playBtn" onclick="togglePlay()">Chạy Auto</button>
+      <button class="btn" id="multiSimBtn" onclick="toggleMultiVehicleSim()">🚘 Mô phỏng nhiều xe</button>
+    </div>
+  </div>
+
+  <div class="cockpit">
+    <!-- LEFT: TESLA 3D AUTOPILOT / BLIND-SPOT SCREEN -->
+    <div class="card">
+      <div class="tesla-header">
+        <div class="blinker-group">
+          <button class="blink-btn" id="leftBlinkBtn" onclick="toggleBlinker('left')">◀ Trái</button>
+          <button class="blink-btn" id="rightBlinkBtn" onclick="toggleBlinker('right')">Phải ▶</button>
+        </div>
+        <button class="btn gray" id="audioBtn" onclick="toggleAudio()" style="padding:4px 9px;font-size:11px;">🔊 Âm báo: Bật</button>
+      </div>
+
+      <div class="drive-mode-bar">
+        <button class="mode-btn active" id="modeDriveBtn" onclick="setDriveMode('normal')">🚗 Lái ra làn &amp; Đang chạy</button>
+        <button class="mode-btn" id="modeDoorBtn" onclick="setDriveMode('door_open')">🚪 Mở cửa xe</button>
+      </div>
+
+      <canvas id="teslaCanvas" width="400" height="430"></canvas>
+
+      <div id="alertStrip" class="alert-strip safe">
+        <div class="dir-lights">
+          <div id="lampFront" class="dir-lamp">▲ TRƯỚC</div>
+          <div id="lampLeft" class="dir-lamp">◀ TRÁI</div>
+          <div id="lampRight" class="dir-lamp">PHẢI ▶</div>
+          <div id="lampRear" class="dir-lamp">▼ SAU</div>
+        </div>
+        <div class="alert-text-row">
+          <div id="alertTitle" style="font-size:13px;font-weight:800;">4 HƯỚNG AN TOÀN</div>
+          <div id="alertSub" style="font-size:11px;color:var(--muted);">Sẵn sàng quét Radar &amp; Camera</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: SWITCHABLE WORKSPACE (CAMERA / MAP / DAG) + KPI STRIP -->
+    <div class="card">
+      <div class="right-header">
+        <div class="tab-group">
+          <button class="tab-btn active" id="tabCamera" onclick="setRightTab('camera')">📷 Camera Thực Tế (S2 + S4)</button>
+          <button class="tab-btn" id="tabMap" onclick="setRightTab('map')">🗺️ Bản đồ Edge–Cloud (RSU)</button>
+          <button class="tab-btn" id="tabDag" onclick="setRightTab('dag')">⚡ Luồng DAG &amp; Độ trễ</button>
+        </div>
+        <span id="epBadge" style="font-size:12px;color:var(--muted);">Episode: 0</span>
+      </div>
+
+      <div class="workspace-body">
+        <!-- TAB 1: CAMERA AI + REAL ROAD -->
+        <div id="cameraPane">
+          <div class="cam-toolbar">
+            <button class="btn green" id="camBtn" onclick="toggleWebcam()">Bật Camera Xe</button>
+            <label class="btn" style="cursor:pointer;">
+              Tải video (.mp4)
+              <input type="file" id="camVideoUpload" accept="video/*" style="display:none" onchange="handleVideoUpload(event)" />
+            </label>
+            <label class="btn gray" style="cursor:pointer;">
+              Tải ảnh
+              <input type="file" id="camUpload" accept="image/*" style="display:none" onchange="handleImageUpload(event)" />
+            </label>
+            <select id="cameraMount" title="Vị trí gắn camera">
+              <option value="dual_side">Cam Đôi (Trái + Phải)</option>
+              <option value="left_side">Cam Hông Trái</option>
+              <option value="right_side">Cam Hông Phải</option>
+            </select>
+            <button class="btn orange" id="vidStopBtn" onclick="stopUploadedVideo()" style="display:none;">Dừng video</button>
+            <span id="camStatus" style="font-size:12px;color:var(--muted);">Sẵn sàng nhận diện Ô tô, Xe máy, Xe đạp, Xe ba gác.</span>
+          </div>
+          <div class="cam-stage">
+            <div class="cam-preview">
+              <svg width="0" height="0" style="position:absolute">
+                <defs>
+                  <filter id="gpuSharpen">
+                    <feConvolveMatrix order="3" kernelMatrix="0 -0.65 0 -0.65 3.6 -0.65 0 -0.65 0" preserveAlpha="true"/>
+                  </filter>
+                </defs>
+              </svg>
+              <video id="camVideo" autoplay playsinline muted style="width:100%;height:100%;max-height:350px;object-fit:contain;display:none;"></video>
+              <canvas id="camOverlay" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none;"></canvas>
+              <img id="camAnnotated" alt="Camera AI S2 Output" />
+              <div id="camPlaceholder" class="cam-placeholder">
+                Bật <strong>Camera Xe</strong>, <strong>Tải video (.mp4)</strong> hoặc <strong>Tải ảnh</strong> lên để AI (YOLOv8n) nhận diện phương tiện và đồng bộ trực tiếp sang màn hình Tesla bên trái.
+              </div>
+            </div>
+            <div id="camResultBox" class="cam-info">
+              <strong>Kết quả Camera AI (S2) &amp; Hybrid S4:</strong><br/>
+              <span style="color:var(--muted)">Chưa có khung hình đầu vào. Khi phát hiện phương tiện ở làn Trái/Phải trùng với xi-nhan, hệ thống sẽ báo <strong>CRITICAL</strong> và phát âm thanh cảnh báo.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: 2D RSU EDGE-CLOUD MAP -->
+        <canvas id="mapCanvas" width="700" height="390"></canvas>
+
+        <!-- TAB 3: DAG S1->S2+S3->S4 -->
+        <div id="dagPane">
+          <div style="background:var(--panel-2);border-radius:8px;padding:10px;border:1px solid var(--border);">
+            <div style="display:flex;justify-content:space-between;font-size:12px;">
+              <span>Tổng thời gian thực hiện DAG (&Sigma;T)</span>
+              <strong id="totalLatText">0.000 s / 3.000 s</strong>
+            </div>
+            <div style="height:10px;background:#090e1a;border-radius:5px;overflow:hidden;margin:6px 0;">
+              <div id="latFill" style="height:100%;width:0%;background:var(--green);transition:width 0.2s;"></div>
+            </div>
+            <div id="latStatus" style="font-size:11px;color:var(--muted);">Ngưỡng an toàn thời gian thực: &lt; 3.0s</div>
+          </div>
+          <div id="dagList" class="dag-grid"></div>
+        </div>
+
+        <!-- BLACKBOX CRITICAL EVENT LOG -->
+        <div class="log-panel">
+          <div class="log-header">
+            <div><strong>Nhật ký sự kiện nguy hiểm (Blackbox CRITICAL)</strong> <span id="logCount" style="color:var(--muted)">(0 sự kiện)</span></div>
+            <div style="display:flex;gap:6px;">
+              <button class="btn gray" style="padding:4px 9px;font-size:11px;" onclick="clearBlackboxLog()">Xóa log</button>
+              <button class="btn" style="padding:4px 10px;font-size:11px;" onclick="exportBlackboxCsv()">Xuất CSV</button>
+            </div>
+          </div>
+          <div class="log-table-wrap">
+            <table class="log-table">
+              <thead>
+                <tr>
+                  <th>Thời gian</th>
+                  <th>Nguồn</th>
+                  <th>Loại xe / Hướng</th>
+                  <th>Khoảng cách</th>
+                  <th>TTC</th>
+                  <th>RSU</th>
+                  <th>Độ trễ</th>
+                  <th>&lt; 3.0s</th>
+                </tr>
+              </thead>
+              <tbody id="blackboxBody">
+                <tr><td colspan="8" style="color:var(--muted);text-align:center;">Chưa ghi nhận sự kiện CRITICAL.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- SHARED KPI STRIP -->
+        <div class="kpi-strip">
+          <div class="kpi">
+            <div class="klabel">Độ trễ TB (&Sigma;T)</div>
+            <div class="kval" id="kpiLatency">0.000 s</div>
+          </div>
+          <div class="kpi">
+            <div class="klabel">Đạt an toàn (&lt; 3.0s)</div>
+            <div class="kval" id="kpiSafety" style="color:var(--green)">100.0%</div>
+          </div>
+          <div class="kpi">
+            <div class="klabel">Handover</div>
+            <div class="kval" id="kpiHandover">0</div>
+          </div>
+          <div class="kpi">
+            <div class="klabel">Early-Exit (S1)</div>
+            <div class="kval" id="kpiEarlyExit" style="color:var(--accent)">0.0%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/state.js?v=20261223a"></script>
+  <script src="/static/js/render.js?v=20261223a"></script>
+  <script src="/static/js/camera.js?v=20261223a"></script>
+</body>
+</html>

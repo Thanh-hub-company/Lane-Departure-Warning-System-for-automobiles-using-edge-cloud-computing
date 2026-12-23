@@ -1,0 +1,53 @@
+File name: results/2026_10_10_prev_servers_plus_service_per_serverDQN/texoutputs/_
+#########INPUT_DICT#########
+Folder : prev_servers_plus_service_per_serverDQN
+alg : nearestserver_prev_servers_plus_service_per_serverDQN
+comment : 
+SimulationTime : 1
+Number of users : 20
+Number of servers : 10
+Number of tasks for each user : 10
+Number of services : 10
+server capacity : 2
+seed : 30
+xlim : 1000
+ylim : 1000
+max_cpu_cycles : 200
+max_data_length : 1500000.0
+min_cpu_frquency : 0.2
+max_cpu_frquency : 30
+min_service_data_length : 10
+max_service_data_length : 1000
+min_rate_between_servers : 10
+max_rate_between_servers : 40
+min_load_on_server : 0.2
+max_load_on_server : 100
+Min rate to cloud : 1
+Max rate to cloud : 3
+Power : 10000
+Bandwidth : 1000000
+Number of episodes : 150000
+Number of runs : 1
+filling steps : 500
+steps to updates : 100
+deadline : 1
+update deadline : True
+beta : 0.1
+velocity : 0
+federated_learning_param_server : 0.0
+caching decision enabled : True
+#########learning_arguments#########
+batch_size : 1024
+learning_rate : 0.001
+hidden_units : [64]
+gamma : 0.9
+max_experiences : 10000
+min_experiences : 1024
+epsilon : 0.001
+maximum_exploration : 20000
+#############GCN_paramaters##################
+layers : [64, 64]
+dropout : 0.5
+output_dim : 1
+learning_rate : 0.001
+#############################################

@@ -1,0 +1,2084 @@
+{
+"j_00001": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.64, "cpucycle": 0.28},
+{"id": "2", "service": 0.15, "cpucycle": 0.38},
+{"id": "3", "service": 0.82, "cpucycle": 0.65},
+{"id": "4", "service": 0.47, "cpucycle": 0.91}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.12},
+{"source": "1", "target": "2", "datalength": 0.45},
+{"source": "2", "target": "3", "datalength": 0.33},
+{"source": "3", "target": "4", "datalength": 0.21},
+{"source": "0", "target": "3", "datalength": 0.78}
+]
+},
+"j_00002": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.31, "cpucycle": 0.52},
+{"id": "2", "service": 0.76, "cpucycle": 0.44},
+{"id": "3", "service": 0.19, "cpucycle": 0.87},
+{"id": "4", "service": 0.58, "cpucycle": 0.12},
+{"id": "5", "service": 0.93, "cpucycle": 0.63}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.25},
+{"source": "1", "target": "2", "datalength": 0.39},
+{"source": "1", "target": "3", "datalength": 0.14},
+{"source": "2", "target": "4", "datalength": 0.68},
+{"source": "3", "target": "4", "datalength": 0.51},
+{"source": "4", "target": "5", "datalength": 0.32}
+]
+},
+"j_00003": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.42, "cpucycle": 0.35},
+{"id": "2", "service": 0.88, "cpucycle": 0.79},
+{"id": "3", "service": 0.23, "cpucycle": 0.16},
+{"id": "4", "service": 0.67, "cpucycle": 0.94},
+{"id": "5", "service": 0.11, "cpucycle": 0.55},
+{"id": "6", "service": 0.95, "cpucycle": 0.82}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.18},
+{"source": "0", "target": "2", "datalength": 0.43},
+{"source": "1", "target": "3", "datalength": 0.27},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "5", "datalength": 0.38},
+{"source": "4", "target": "5", "datalength": 0.15},
+{"source": "5", "target": "6", "datalength": 0.49}
+]
+},
+"j_00004": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.29, "cpucycle": 0.61},
+{"id": "2", "service": 0.54, "cpucycle": 0.22},
+{"id": "3", "service": 0.81, "cpucycle": 0.73},
+{"id": "4", "service": 0.36, "cpucycle": 0.48}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.31},
+{"source": "1", "target": "2", "datalength": 0.56},
+{"source": "1", "target": "3", "datalength": 0.24},
+{"source": "2", "target": "4", "datalength": 0.42},
+{"source": "3", "target": "4", "datalength": 0.19}
+]
+},
+"j_00005": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.17, "cpucycle": 0.49},
+{"id": "2", "service": 0.63, "cpucycle": 0.83},
+{"id": "3", "service": 0.45, "cpucycle": 0.27},
+{"id": "4", "service": 0.72, "cpucycle": 0.66},
+{"id": "5", "service": 0.38, "cpucycle": 0.91},
+{"id": "6", "service": 0.84, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.22},
+{"source": "0", "target": "2", "datalength": 0.57},
+{"source": "1", "target": "3", "datalength": 0.33},
+{"source": "2", "target": "4", "datalength": 0.16},
+{"source": "3", "target": "5", "datalength": 0.74},
+{"source": "4", "target": "5", "datalength": 0.28},
+{"source": "5", "target": "6", "datalength": 0.41}
+]
+},
+"j_00006": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.51, "cpucycle": 0.77},
+{"id": "2", "service": 0.26, "cpucycle": 0.31},
+{"id": "3", "service": 0.79, "cpucycle": 0.58},
+{"id": "4", "service": 0.14, "cpucycle": 0.92}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.35},
+{"source": "1", "target": "2", "datalength": 0.62},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.44}
+]
+},
+"j_00007": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.33, "cpucycle": 0.42},
+{"id": "2", "service": 0.71, "cpucycle": 0.85},
+{"id": "3", "service": 0.48, "cpucycle": 0.19},
+{"id": "4", "service": 0.92, "cpucycle": 0.67},
+{"id": "5", "service": 0.22, "cpucycle": 0.53}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.29},
+{"source": "1", "target": "2", "datalength": 0.41},
+{"source": "1", "target": "3", "datalength": 0.15},
+{"source": "2", "target": "4", "datalength": 0.73},
+{"source": "3", "target": "4", "datalength": 0.36},
+{"source": "4", "target": "5", "datalength": 0.21}
+]
+},
+"j_00008": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.62, "cpucycle": 0.39},
+{"id": "2", "service": 0.18, "cpucycle": 0.74},
+{"id": "3", "service": 0.85, "cpucycle": 0.28},
+{"id": "4", "service": 0.39, "cpucycle": 0.81},
+{"id": "5", "service": 0.77, "cpucycle": 0.46},
+{"id": "6", "service": 0.25, "cpucycle": 0.62},
+{"id": "7", "service": 0.91, "cpucycle": 0.93}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.13},
+{"source": "0", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.27},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "5", "datalength": 0.38},
+{"source": "4", "target": "5", "datalength": 0.19},
+{"source": "5", "target": "6", "datalength": 0.52},
+{"source": "6", "target": "7", "datalength": 0.24}
+]
+},
+"j_00009": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.27, "cpucycle": 0.53},
+{"id": "2", "service": 0.69, "cpucycle": 0.21},
+{"id": "3", "service": 0.41, "cpucycle": 0.88},
+{"id": "4", "service": 0.86, "cpucycle": 0.45}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.37},
+{"source": "1", "target": "2", "datalength": 0.49},
+{"source": "2", "target": "3", "datalength": 0.23},
+{"source": "3", "target": "4", "datalength": 0.62},
+{"source": "0", "target": "2", "datalength": 0.81}
+]
+},
+"j_00010": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.44, "cpucycle": 0.68},
+{"id": "2", "service": 0.12, "cpucycle": 0.35},
+{"id": "3", "service": 0.78, "cpucycle": 0.91},
+{"id": "4", "service": 0.53, "cpucycle": 0.14},
+{"id": "5", "service": 0.96, "cpucycle": 0.72}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.19},
+{"source": "1", "target": "2", "datalength": 0.33},
+{"source": "1", "target": "3", "datalength": 0.58},
+{"source": "2", "target": "4", "datalength": 0.27},
+{"source": "3", "target": "4", "datalength": 0.41},
+{"source": "4", "target": "5", "datalength": 0.16}
+]
+},
+"j_00011": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.38, "cpucycle": 0.57},
+{"id": "2", "service": 0.82, "cpucycle": 0.29},
+{"id": "3", "service": 0.15, "cpucycle": 0.83},
+{"id": "4", "service": 0.61, "cpucycle": 0.41}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.21},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "2", "target": "3", "datalength": 0.32},
+{"source": "3", "target": "4", "datalength": 0.18}
+]
+},
+"j_00012": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.21, "cpucycle": 0.45},
+{"id": "2", "service": 0.65, "cpucycle": 0.78},
+{"id": "3", "service": 0.39, "cpucycle": 0.12},
+{"id": "4", "service": 0.87, "cpucycle": 0.69},
+{"id": "5", "service": 0.52, "cpucycle": 0.34},
+{"id": "6", "service": 0.14, "cpucycle": 0.88}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.52},
+{"source": "1", "target": "3", "datalength": 0.28},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.41},
+{"source": "4", "target": "5", "datalength": 0.19},
+{"source": "5", "target": "6", "datalength": 0.37}
+]
+},
+"j_00013": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.57, "cpucycle": 0.81},
+{"id": "2", "service": 0.24, "cpucycle": 0.36},
+{"id": "3", "service": 0.73, "cpucycle": 0.62},
+{"id": "4", "service": 0.41, "cpucycle": 0.15},
+{"id": "5", "service": 0.89, "cpucycle": 0.94}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.33},
+{"source": "1", "target": "2", "datalength": 0.54},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.67},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.45}
+]
+},
+"j_00014": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.19, "cpucycle": 0.64},
+{"id": "2", "service": 0.75, "cpucycle": 0.27},
+{"id": "3", "service": 0.32, "cpucycle": 0.83},
+{"id": "4", "service": 0.88, "cpucycle": 0.51}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.26},
+{"source": "1", "target": "2", "datalength": 0.41},
+{"source": "2", "target": "3", "datalength": 0.59},
+{"source": "3", "target": "4", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.72}
+]
+},
+"j_00015": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.46, "cpucycle": 0.38},
+{"id": "2", "service": 0.83, "cpucycle": 0.72},
+{"id": "3", "service": 0.12, "cpucycle": 0.54},
+{"id": "4", "service": 0.68, "cpucycle": 0.19},
+{"id": "5", "service": 0.35, "cpucycle": 0.86},
+{"id": "6", "service": 0.91, "cpucycle": 0.43},
+{"id": "7", "service": 0.27, "cpucycle": 0.67}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.14},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.29},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "5", "datalength": 0.36},
+{"source": "4", "target": "5", "datalength": 0.22},
+{"source": "5", "target": "6", "datalength": 0.53},
+{"source": "6", "target": "7", "datalength": 0.18}
+]
+},
+"j_00016": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.28, "cpucycle": 0.71},
+{"id": "2", "service": 0.64, "cpucycle": 0.18},
+{"id": "3", "service": 0.51, "cpucycle": 0.89},
+{"id": "4", "service": 0.93, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.31},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.58},
+{"source": "3", "target": "4", "datalength": 0.16}
+]
+},
+"j_00017": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.35, "cpucycle": 0.44},
+{"id": "2", "service": 0.77, "cpucycle": 0.82},
+{"id": "3", "service": 0.16, "cpucycle": 0.29},
+{"id": "4", "service": 0.59, "cpucycle": 0.63},
+{"id": "5", "service": 0.82, "cpucycle": 0.17}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.24},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.38},
+{"source": "2", "target": "4", "datalength": 0.69},
+{"source": "3", "target": "4", "datalength": 0.12},
+{"source": "4", "target": "5", "datalength": 0.43}
+]
+},
+"j_00018": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.52, "cpucycle": 0.66},
+{"id": "2", "service": 0.21, "cpucycle": 0.39},
+{"id": "3", "service": 0.86, "cpucycle": 0.75},
+{"id": "4", "service": 0.43, "cpucycle": 0.11},
+{"id": "5", "service": 0.97, "cpucycle": 0.84},
+{"id": "6", "service": 0.31, "cpucycle": 0.58}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.44},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.65},
+{"source": "3", "target": "5", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.19},
+{"source": "5", "target": "6", "datalength": 0.47}
+]
+},
+"j_00019": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.14, "cpucycle": 0.51},
+{"id": "2", "service": 0.68, "cpucycle": 0.23},
+{"id": "3", "service": 0.37, "cpucycle": 0.86},
+{"id": "4", "service": 0.81, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.53},
+{"source": "2", "target": "3", "datalength": 0.19},
+{"source": "3", "target": "4", "datalength": 0.36}
+]
+},
+"j_00020": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.41, "cpucycle": 0.37},
+{"id": "2", "service": 0.79, "cpucycle": 0.81},
+{"id": "3", "service": 0.25, "cpucycle": 0.49},
+{"id": "4", "service": 0.63, "cpucycle": 0.18},
+{"id": "5", "service": 0.88, "cpucycle": 0.76}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.21},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "1", "target": "3", "datalength": 0.17},
+{"source": "2", "target": "4", "datalength": 0.62},
+{"source": "3", "target": "4", "datalength": 0.35},
+{"source": "4", "target": "5", "datalength": 0.27}
+]
+},
+"j_00021": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.23, "cpucycle": 0.58},
+{"id": "2", "service": 0.59, "cpucycle": 0.24},
+{"id": "3", "service": 0.84, "cpucycle": 0.71},
+{"id": "4", "service": 0.37, "cpucycle": 0.93}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.34},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "2", "target": "3", "datalength": 0.28},
+{"source": "3", "target": "4", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.77}
+]
+},
+"j_00022": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.48, "cpucycle": 0.63},
+{"id": "2", "service": 0.16, "cpucycle": 0.41},
+{"id": "3", "service": 0.72, "cpucycle": 0.85},
+{"id": "4", "service": 0.33, "cpucycle": 0.22},
+{"id": "5", "service": 0.94, "cpucycle": 0.69},
+{"id": "6", "service": 0.58, "cpucycle": 0.38}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.19},
+{"source": "0", "target": "2", "datalength": 0.46},
+{"source": "1", "target": "3", "datalength": 0.31},
+{"source": "2", "target": "4", "datalength": 0.58},
+{"source": "3", "target": "5", "datalength": 0.24},
+{"source": "4", "target": "5", "datalength": 0.15},
+{"source": "5", "target": "6", "datalength": 0.42}
+]
+},
+"j_00023": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.32, "cpucycle": 0.47},
+{"id": "2", "service": 0.81, "cpucycle": 0.76},
+{"id": "3", "service": 0.44, "cpucycle": 0.18},
+{"id": "4", "service": 0.89, "cpucycle": 0.53}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.25},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "1", "target": "3", "datalength": 0.19},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "4", "datalength": 0.32}
+]
+},
+"j_00024": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.61, "cpucycle": 0.32},
+{"id": "2", "service": 0.27, "cpucycle": 0.89},
+{"id": "3", "service": 0.74, "cpucycle": 0.41},
+{"id": "4", "service": 0.18, "cpucycle": 0.67},
+{"id": "5", "service": 0.85, "cpucycle": 0.25}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.22},
+{"source": "1", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.16},
+{"source": "2", "target": "4", "datalength": 0.71},
+{"source": "3", "target": "4", "datalength": 0.38},
+{"source": "4", "target": "5", "datalength": 0.29}
+]
+},
+"j_00025": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.15, "cpucycle": 0.62},
+{"id": "2", "service": 0.53, "cpucycle": 0.28},
+{"id": "3", "service": 0.91, "cpucycle": 0.74},
+{"id": "4", "service": 0.36, "cpucycle": 0.45},
+{"id": "5", "service": 0.78, "cpucycle": 0.83},
+{"id": "6", "service": 0.24, "cpucycle": 0.19},
+{"id": "7", "service": 0.86, "cpucycle": 0.57}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.18},
+{"source": "0", "target": "2", "datalength": 0.53},
+{"source": "1", "target": "3", "datalength": 0.27},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "5", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.22},
+{"source": "5", "target": "6", "datalength": 0.49},
+{"source": "6", "target": "7", "datalength": 0.15}
+]
+},
+"j_00026": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.39, "cpucycle": 0.54},
+{"id": "2", "service": 0.72, "cpucycle": 0.17},
+{"id": "3", "service": 0.21, "cpucycle": 0.86},
+{"id": "4", "service": 0.65, "cpucycle": 0.39}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.49},
+{"source": "2", "target": "3", "datalength": 0.14},
+{"source": "3", "target": "4", "datalength": 0.38}
+]
+},
+"j_00027": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.22, "cpucycle": 0.41},
+{"id": "2", "service": 0.66, "cpucycle": 0.78},
+{"id": "3", "service": 0.43, "cpucycle": 0.15},
+{"id": "4", "service": 0.87, "cpucycle": 0.62},
+{"id": "5", "service": 0.31, "cpucycle": 0.94}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.23},
+{"source": "1", "target": "2", "datalength": 0.46},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.65},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.22}
+]
+},
+"j_00028": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.54, "cpucycle": 0.68},
+{"id": "2", "service": 0.18, "cpucycle": 0.32},
+{"id": "3", "service": 0.81, "cpucycle": 0.87},
+{"id": "4", "service": 0.37, "cpucycle": 0.21},
+{"id": "5", "service": 0.92, "cpucycle": 0.59},
+{"id": "6", "service": 0.46, "cpucycle": 0.43}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.49},
+{"source": "1", "target": "3", "datalength": 0.28},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.25},
+{"source": "4", "target": "5", "datalength": 0.17},
+{"source": "5", "target": "6", "datalength": 0.41}
+]
+},
+"j_00029": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.31, "cpucycle": 0.59},
+{"id": "2", "service": 0.74, "cpucycle": 0.26},
+{"id": "3", "service": 0.48, "cpucycle": 0.82},
+{"id": "4", "service": 0.93, "cpucycle": 0.37}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.32},
+{"source": "1", "target": "2", "datalength": 0.54},
+{"source": "2", "target": "3", "datalength": 0.21},
+{"source": "3", "target": "4", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.68}
+]
+},
+"j_00030": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.25, "cpucycle": 0.43},
+{"id": "2", "service": 0.68, "cpucycle": 0.77},
+{"id": "3", "service": 0.32, "cpucycle": 0.16},
+{"id": "4", "service": 0.83, "cpucycle": 0.64},
+{"id": "5", "service": 0.47, "cpucycle": 0.92}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.22},
+{"source": "1", "target": "2", "datalength": 0.45},
+{"source": "1", "target": "3", "datalength": 0.19},
+{"source": "2", "target": "4", "datalength": 0.67},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.34}
+]
+},
+"j_00031": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.43, "cpucycle": 0.61},
+{"id": "2", "service": 0.17, "cpucycle": 0.34},
+{"id": "3", "service": 0.76, "cpucycle": 0.88},
+{"id": "4", "service": 0.29, "cpucycle": 0.52}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.24},
+{"source": "1", "target": "2", "datalength": 0.42},
+{"source": "2", "target": "3", "datalength": 0.57},
+{"source": "3", "target": "4", "datalength": 0.19}
+]
+},
+"j_00032": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.18, "cpucycle": 0.47},
+{"id": "2", "service": 0.62, "cpucycle": 0.79},
+{"id": "3", "service": 0.35, "cpucycle": 0.14},
+{"id": "4", "service": 0.81, "cpucycle": 0.66},
+{"id": "5", "service": 0.49, "cpucycle": 0.32},
+{"id": "6", "service": 0.94, "cpucycle": 0.85}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.49},
+{"source": "1", "target": "3", "datalength": 0.31},
+{"source": "2", "target": "4", "datalength": 0.62},
+{"source": "3", "target": "5", "datalength": 0.38},
+{"source": "4", "target": "5", "datalength": 0.21},
+{"source": "5", "target": "6", "datalength": 0.43}
+]
+},
+"j_00033": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.58, "cpucycle": 0.72},
+{"id": "2", "service": 0.23, "cpucycle": 0.39},
+{"id": "3", "service": 0.87, "cpucycle": 0.61},
+{"id": "4", "service": 0.42, "cpucycle": 0.18},
+{"id": "5", "service": 0.96, "cpucycle": 0.87}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.53},
+{"source": "1", "target": "3", "datalength": 0.21},
+{"source": "2", "target": "4", "datalength": 0.66},
+{"source": "3", "target": "4", "datalength": 0.34},
+{"source": "4", "target": "5", "datalength": 0.23}
+]
+},
+"j_00034": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.21, "cpucycle": 0.54},
+{"id": "2", "service": 0.73, "cpucycle": 0.28},
+{"id": "3", "service": 0.36, "cpucycle": 0.81},
+{"id": "4", "service": 0.89, "cpucycle": 0.46}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.26},
+{"source": "1", "target": "2", "datalength": 0.48},
+{"source": "2", "target": "3", "datalength": 0.17},
+{"source": "3", "target": "4", "datalength": 0.39},
+{"source": "0", "target": "2", "datalength": 0.71}
+]
+},
+"j_00035": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.37, "cpucycle": 0.41},
+{"id": "2", "service": 0.84, "cpucycle": 0.76},
+{"id": "3", "service": 0.19, "cpucycle": 0.52},
+{"id": "4", "service": 0.63, "cpucycle": 0.23},
+{"id": "5", "service": 0.28, "cpucycle": 0.89},
+{"id": "6", "service": 0.92, "cpucycle": 0.47},
+{"id": "7", "service": 0.55, "cpucycle": 0.64}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.46},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.58},
+{"source": "3", "target": "5", "datalength": 0.34},
+{"source": "4", "target": "5", "datalength": 0.21},
+{"source": "5", "target": "6", "datalength": 0.51},
+{"source": "6", "target": "7", "datalength": 0.17}
+]
+},
+"j_00036": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.48, "cpucycle": 0.67},
+{"id": "2", "service": 0.16, "cpucycle": 0.22},
+{"id": "3", "service": 0.71, "cpucycle": 0.84},
+{"id": "4", "service": 0.34, "cpucycle": 0.51}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.29},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "2", "target": "3", "datalength": 0.16},
+{"source": "3", "target": "4", "datalength": 0.38}
+]
+},
+"j_00037": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.26, "cpucycle": 0.43},
+{"id": "2", "service": 0.67, "cpucycle": 0.81},
+{"id": "3", "service": 0.41, "cpucycle": 0.19},
+{"id": "4", "service": 0.85, "cpucycle": 0.64},
+{"id": "5", "service": 0.52, "cpucycle": 0.93}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.21},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.35}
+]
+},
+"j_00038": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.53, "cpucycle": 0.74},
+{"id": "2", "service": 0.22, "cpucycle": 0.38},
+{"id": "3", "service": 0.79, "cpucycle": 0.91},
+{"id": "4", "service": 0.38, "cpucycle": 0.16},
+{"id": "5", "service": 0.94, "cpucycle": 0.58},
+{"id": "6", "service": 0.47, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.18},
+{"source": "0", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.27},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "5", "datalength": 0.23},
+{"source": "4", "target": "5", "datalength": 0.18},
+{"source": "5", "target": "6", "datalength": 0.39}
+]
+},
+"j_00039": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.19, "cpucycle": 0.56},
+{"id": "2", "service": 0.72, "cpucycle": 0.29},
+{"id": "3", "service": 0.43, "cpucycle": 0.83},
+{"id": "4", "service": 0.88, "cpucycle": 0.34}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.31},
+{"source": "1", "target": "2", "datalength": 0.53},
+{"source": "2", "target": "3", "datalength": 0.22},
+{"source": "3", "target": "4", "datalength": 0.14},
+{"source": "0", "target": "2", "datalength": 0.69}
+]
+},
+"j_00040": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.34, "cpucycle": 0.48},
+{"id": "2", "service": 0.78, "cpucycle": 0.82},
+{"id": "3", "service": 0.21, "cpucycle": 0.15},
+{"id": "4", "service": 0.65, "cpucycle": 0.69},
+{"id": "5", "service": 0.91, "cpucycle": 0.37}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.23},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.16},
+{"source": "2", "target": "4", "datalength": 0.62},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.26}
+]
+},
+"j_00041": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.42, "cpucycle": 0.63},
+{"id": "2", "service": 0.18, "cpucycle": 0.27},
+{"id": "3", "service": 0.83, "cpucycle": 0.89},
+{"id": "4", "service": 0.26, "cpucycle": 0.51}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.25},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "2", "target": "3", "datalength": 0.58},
+{"source": "3", "target": "4", "datalength": 0.18}
+]
+},
+"j_00042": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.17, "cpucycle": 0.42},
+{"id": "2", "service": 0.61, "cpucycle": 0.75},
+{"id": "3", "service": 0.38, "cpucycle": 0.13},
+{"id": "4", "service": 0.82, "cpucycle": 0.68},
+{"id": "5", "service": 0.44, "cpucycle": 0.31},
+{"id": "6", "service": 0.93, "cpucycle": 0.87}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "5", "datalength": 0.37},
+{"source": "4", "target": "5", "datalength": 0.22},
+{"source": "5", "target": "6", "datalength": 0.45}
+]
+},
+"j_00043": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.56, "cpucycle": 0.71},
+{"id": "2", "service": 0.24, "cpucycle": 0.38},
+{"id": "3", "service": 0.85, "cpucycle": 0.64},
+{"id": "4", "service": 0.39, "cpucycle": 0.17},
+{"id": "5", "service": 0.95, "cpucycle": 0.86}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.23},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.32},
+{"source": "4", "target": "5", "datalength": 0.21}
+]
+},
+"j_00044": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.23, "cpucycle": 0.52},
+{"id": "2", "service": 0.71, "cpucycle": 0.29},
+{"id": "3", "service": 0.38, "cpucycle": 0.83},
+{"id": "4", "service": 0.87, "cpucycle": 0.44}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.46},
+{"source": "2", "target": "3", "datalength": 0.19},
+{"source": "3", "target": "4", "datalength": 0.37},
+{"source": "0", "target": "2", "datalength": 0.73}
+]
+},
+"j_00045": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.36, "cpucycle": 0.43},
+{"id": "2", "service": 0.82, "cpucycle": 0.78},
+{"id": "3", "service": 0.18, "cpucycle": 0.51},
+{"id": "4", "service": 0.64, "cpucycle": 0.22},
+{"id": "5", "service": 0.29, "cpucycle": 0.87},
+{"id": "6", "service": 0.91, "cpucycle": 0.49},
+{"id": "7", "service": 0.52, "cpucycle": 0.62}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.31},
+{"source": "2", "target": "4", "datalength": 0.59},
+{"source": "3", "target": "5", "datalength": 0.33},
+{"source": "4", "target": "5", "datalength": 0.23},
+{"source": "5", "target": "6", "datalength": 0.52},
+{"source": "6", "target": "7", "datalength": 0.19}
+]
+},
+"j_00046": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.47, "cpucycle": 0.65},
+{"id": "2", "service": 0.15, "cpucycle": 0.24},
+{"id": "3", "service": 0.73, "cpucycle": 0.82},
+{"id": "4", "service": 0.32, "cpucycle": 0.49}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.36}
+]
+},
+"j_00047": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.24, "cpucycle": 0.45},
+{"id": "2", "service": 0.65, "cpucycle": 0.83},
+{"id": "3", "service": 0.39, "cpucycle": 0.17},
+{"id": "4", "service": 0.83, "cpucycle": 0.62},
+{"id": "5", "service": 0.51, "cpucycle": 0.91}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.22},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "1", "target": "3", "datalength": 0.19},
+{"source": "2", "target": "4", "datalength": 0.65},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.33}
+]
+},
+"j_00048": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.51, "cpucycle": 0.72},
+{"id": "2", "service": 0.21, "cpucycle": 0.36},
+{"id": "3", "service": 0.78, "cpucycle": 0.88},
+{"id": "4", "service": 0.36, "cpucycle": 0.19},
+{"id": "5", "service": 0.93, "cpucycle": 0.56},
+{"id": "6", "service": 0.45, "cpucycle": 0.41}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.49},
+{"source": "1", "target": "3", "datalength": 0.28},
+{"source": "2", "target": "4", "datalength": 0.62},
+{"source": "3", "target": "5", "datalength": 0.24},
+{"source": "4", "target": "5", "datalength": 0.16},
+{"source": "5", "target": "6", "datalength": 0.38}
+]
+},
+"j_00049": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.18, "cpucycle": 0.54},
+{"id": "2", "service": 0.71, "cpucycle": 0.28},
+{"id": "3", "service": 0.42, "cpucycle": 0.81},
+{"id": "4", "service": 0.86, "cpucycle": 0.36}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.32},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "2", "target": "3", "datalength": 0.24},
+{"source": "3", "target": "4", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.67}
+]
+},
+"j_00050": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.32, "cpucycle": 0.46},
+{"id": "2", "service": 0.76, "cpucycle": 0.84},
+{"id": "3", "service": 0.22, "cpucycle": 0.17},
+{"id": "4", "service": 0.67, "cpucycle": 0.68},
+{"id": "5", "service": 0.89, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.24},
+{"source": "1", "target": "2", "datalength": 0.45},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.25}
+]
+},
+"j_00051": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.41, "cpucycle": 0.62},
+{"id": "2", "service": 0.19, "cpucycle": 0.29},
+{"id": "3", "service": 0.81, "cpucycle": 0.87},
+{"id": "4", "service": 0.28, "cpucycle": 0.53}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.26},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "2", "target": "3", "datalength": 0.56},
+{"source": "3", "target": "4", "datalength": 0.17}
+]
+},
+"j_00052": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.16, "cpucycle": 0.44},
+{"id": "2", "service": 0.63, "cpucycle": 0.77},
+{"id": "3", "service": 0.36, "cpucycle": 0.15},
+{"id": "4", "service": 0.84, "cpucycle": 0.66},
+{"id": "5", "service": 0.46, "cpucycle": 0.33},
+{"id": "6", "service": 0.91, "cpucycle": 0.86}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.33},
+{"source": "2", "target": "4", "datalength": 0.62},
+{"source": "3", "target": "5", "datalength": 0.36},
+{"source": "4", "target": "5", "datalength": 0.24},
+{"source": "5", "target": "6", "datalength": 0.43}
+]
+},
+"j_00053": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.54, "cpucycle": 0.73},
+{"id": "2", "service": 0.22, "cpucycle": 0.36},
+{"id": "3", "service": 0.83, "cpucycle": 0.66},
+{"id": "4", "service": 0.38, "cpucycle": 0.19},
+{"id": "5", "service": 0.94, "cpucycle": 0.88}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.24}
+]
+},
+"j_00054": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.22, "cpucycle": 0.51},
+{"id": "2", "service": 0.69, "cpucycle": 0.31},
+{"id": "3", "service": 0.37, "cpucycle": 0.84},
+{"id": "4", "service": 0.85, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.36},
+{"source": "0", "target": "2", "datalength": 0.74}
+]
+},
+"j_00055": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.38, "cpucycle": 0.45},
+{"id": "2", "service": 0.81, "cpucycle": 0.76},
+{"id": "3", "service": 0.17, "cpucycle": 0.53},
+{"id": "4", "service": 0.66, "cpucycle": 0.24},
+{"id": "5", "service": 0.27, "cpucycle": 0.85},
+{"id": "6", "service": 0.89, "cpucycle": 0.48},
+{"id": "7", "service": 0.54, "cpucycle": 0.63}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.57},
+{"source": "3", "target": "5", "datalength": 0.35},
+{"source": "4", "target": "5", "datalength": 0.21},
+{"source": "5", "target": "6", "datalength": 0.53},
+{"source": "6", "target": "7", "datalength": 0.18}
+]
+},
+"j_00056": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.45, "cpucycle": 0.66},
+{"id": "2", "service": 0.17, "cpucycle": 0.25},
+{"id": "3", "service": 0.75, "cpucycle": 0.81},
+{"id": "4", "service": 0.31, "cpucycle": 0.48}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.49},
+{"source": "2", "target": "3", "datalength": 0.17},
+{"source": "3", "target": "4", "datalength": 0.35}
+]
+},
+"j_00057": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.26, "cpucycle": 0.47},
+{"id": "2", "service": 0.67, "cpucycle": 0.81},
+{"id": "3", "service": 0.38, "cpucycle": 0.16},
+{"id": "4", "service": 0.81, "cpucycle": 0.64},
+{"id": "5", "service": 0.49, "cpucycle": 0.93}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.21},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.32}
+]
+},
+"j_00058": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.53, "cpucycle": 0.74},
+{"id": "2", "service": 0.23, "cpucycle": 0.38},
+{"id": "3", "service": 0.76, "cpucycle": 0.87},
+{"id": "4", "service": 0.35, "cpucycle": 0.18},
+{"id": "5", "service": 0.91, "cpucycle": 0.58},
+{"id": "6", "service": 0.43, "cpucycle": 0.43}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.18},
+{"source": "0", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.29},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.22},
+{"source": "4", "target": "5", "datalength": 0.17},
+{"source": "5", "target": "6", "datalength": 0.39}
+]
+},
+"j_00059": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.21, "cpucycle": 0.53},
+{"id": "2", "service": 0.69, "cpucycle": 0.27},
+{"id": "3", "service": 0.44, "cpucycle": 0.82},
+{"id": "4", "service": 0.87, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.31},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "2", "target": "3", "datalength": 0.23},
+{"source": "3", "target": "4", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.68}
+]
+},
+"j_00060": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.31, "cpucycle": 0.47},
+{"id": "2", "service": 0.77, "cpucycle": 0.83},
+{"id": "3", "service": 0.23, "cpucycle": 0.16},
+{"id": "4", "service": 0.66, "cpucycle": 0.68},
+{"id": "5", "service": 0.88, "cpucycle": 0.36}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.23},
+{"source": "1", "target": "2", "datalength": 0.46},
+{"source": "1", "target": "3", "datalength": 0.17},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.26}
+]
+},
+"j_00061": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.43, "cpucycle": 0.61},
+{"id": "2", "service": 0.17, "cpucycle": 0.28},
+{"id": "3", "service": 0.82, "cpucycle": 0.88},
+{"id": "4", "service": 0.27, "cpucycle": 0.52}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.25},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "2", "target": "3", "datalength": 0.57},
+{"source": "3", "target": "4", "datalength": 0.18}
+]
+},
+"j_00062": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.15, "cpucycle": 0.43},
+{"id": "2", "service": 0.62, "cpucycle": 0.76},
+{"id": "3", "service": 0.37, "cpucycle": 0.14},
+{"id": "4", "service": 0.83, "cpucycle": 0.67},
+{"id": "5", "service": 0.45, "cpucycle": 0.32},
+{"id": "6", "service": 0.92, "cpucycle": 0.86}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "5", "datalength": 0.37},
+{"source": "4", "target": "5", "datalength": 0.23},
+{"source": "5", "target": "6", "datalength": 0.44}
+]
+},
+"j_00063": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.55, "cpucycle": 0.72},
+{"id": "2", "service": 0.23, "cpucycle": 0.37},
+{"id": "3", "service": 0.84, "cpucycle": 0.65},
+{"id": "4", "service": 0.39, "cpucycle": 0.18},
+{"id": "5", "service": 0.95, "cpucycle": 0.87}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.23}
+]
+},
+"j_00064": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.22, "cpucycle": 0.52},
+{"id": "2", "service": 0.71, "cpucycle": 0.31},
+{"id": "3", "service": 0.38, "cpucycle": 0.83},
+{"id": "4", "service": 0.86, "cpucycle": 0.43}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.36},
+{"source": "0", "target": "2", "datalength": 0.73}
+]
+},
+"j_00065": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.37, "cpucycle": 0.44},
+{"id": "2", "service": 0.82, "cpucycle": 0.77},
+{"id": "3", "service": 0.18, "cpucycle": 0.52},
+{"id": "4", "service": 0.65, "cpucycle": 0.23},
+{"id": "5", "service": 0.28, "cpucycle": 0.86},
+{"id": "6", "service": 0.9, "cpucycle": 0.48},
+{"id": "7", "service": 0.53, "cpucycle": 0.63}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.58},
+{"source": "3", "target": "5", "datalength": 0.34},
+{"source": "4", "target": "5", "datalength": 0.22},
+{"source": "5", "target": "6", "datalength": 0.52},
+{"source": "6", "target": "7", "datalength": 0.18}
+]
+},
+"j_00066": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.46, "cpucycle": 0.65},
+{"id": "2", "service": 0.16, "cpucycle": 0.24},
+{"id": "3", "service": 0.74, "cpucycle": 0.82},
+{"id": "4", "service": 0.31, "cpucycle": 0.49}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "2", "target": "3", "datalength": 0.17},
+{"source": "3", "target": "4", "datalength": 0.36}
+]
+},
+"j_00067": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.25, "cpucycle": 0.46},
+{"id": "2", "service": 0.66, "cpucycle": 0.82},
+{"id": "3", "service": 0.39, "cpucycle": 0.17},
+{"id": "4", "service": 0.82, "cpucycle": 0.63},
+{"id": "5", "service": 0.5, "cpucycle": 0.92}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.22},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "1", "target": "3", "datalength": 0.19},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.33}
+]
+},
+"j_00068": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.52, "cpucycle": 0.73},
+{"id": "2", "service": 0.22, "cpucycle": 0.37},
+{"id": "3", "service": 0.77, "cpucycle": 0.88},
+{"id": "4", "service": 0.36, "cpucycle": 0.18},
+{"id": "5", "service": 0.92, "cpucycle": 0.57},
+{"id": "6", "service": 0.44, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.5},
+{"source": "1", "target": "3", "datalength": 0.28},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.23},
+{"source": "4", "target": "5", "datalength": 0.17},
+{"source": "5", "target": "6", "datalength": 0.38}
+]
+},
+"j_00069": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.19, "cpucycle": 0.55},
+{"id": "2", "service": 0.7, "cpucycle": 0.28},
+{"id": "3", "service": 0.43, "cpucycle": 0.82},
+{"id": "4", "service": 0.87, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.32},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "2", "target": "3", "datalength": 0.23},
+{"source": "3", "target": "4", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.68}
+]
+},
+"j_00070": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.32, "cpucycle": 0.46},
+{"id": "2", "service": 0.76, "cpucycle": 0.84},
+{"id": "3", "service": 0.22, "cpucycle": 0.17},
+{"id": "4", "service": 0.67, "cpucycle": 0.68},
+{"id": "5", "service": 0.89, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.24},
+{"source": "1", "target": "2", "datalength": 0.45},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.25}
+]
+},
+"j_00071": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.42, "cpucycle": 0.62},
+{"id": "2", "service": 0.18, "cpucycle": 0.28},
+{"id": "3", "service": 0.81, "cpucycle": 0.87},
+{"id": "4", "service": 0.28, "cpucycle": 0.53}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.26},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "2", "target": "3", "datalength": 0.56},
+{"source": "3", "target": "4", "datalength": 0.17}
+]
+},
+"j_00072": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.16, "cpucycle": 0.44},
+{"id": "2", "service": 0.63, "cpucycle": 0.77},
+{"id": "3", "service": 0.36, "cpucycle": 0.15},
+{"id": "4", "service": 0.84, "cpucycle": 0.66},
+{"id": "5", "service": 0.46, "cpucycle": 0.33},
+{"id": "6", "service": 0.91, "cpucycle": 0.86}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.33},
+{"source": "2", "target": "4", "datalength": 0.62},
+{"source": "3", "target": "5", "datalength": 0.36},
+{"source": "4", "target": "5", "datalength": 0.24},
+{"source": "5", "target": "6", "datalength": 0.43}
+]
+},
+"j_00073": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.54, "cpucycle": 0.73},
+{"id": "2", "service": 0.22, "cpucycle": 0.36},
+{"id": "3", "service": 0.83, "cpucycle": 0.66},
+{"id": "4", "service": 0.38, "cpucycle": 0.19},
+{"id": "5", "service": 0.94, "cpucycle": 0.88}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.24}
+]
+},
+"j_00074": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.22, "cpucycle": 0.51},
+{"id": "2", "service": 0.69, "cpucycle": 0.31},
+{"id": "3", "service": 0.37, "cpucycle": 0.84},
+{"id": "4", "service": 0.85, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.36},
+{"source": "0", "target": "2", "datalength": 0.74}
+]
+},
+"j_00075": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.38, "cpucycle": 0.45},
+{"id": "2", "service": 0.81, "cpucycle": 0.76},
+{"id": "3", "service": 0.17, "cpucycle": 0.53},
+{"id": "4", "service": 0.66, "cpucycle": 0.24},
+{"id": "5", "service": 0.27, "cpucycle": 0.85},
+{"id": "6", "service": 0.89, "cpucycle": 0.48},
+{"id": "7", "service": 0.54, "cpucycle": 0.63}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.57},
+{"source": "3", "target": "5", "datalength": 0.35},
+{"source": "4", "target": "5", "datalength": 0.21},
+{"source": "5", "target": "6", "datalength": 0.53},
+{"source": "6", "target": "7", "datalength": 0.18}
+]
+},
+"j_00076": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.45, "cpucycle": 0.66},
+{"id": "2", "service": 0.17, "cpucycle": 0.25},
+{"id": "3", "service": 0.75, "cpucycle": 0.81},
+{"id": "4", "service": 0.31, "cpucycle": 0.48}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.49},
+{"source": "2", "target": "3", "datalength": 0.17},
+{"source": "3", "target": "4", "datalength": 0.35}
+]
+},
+"j_00077": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.26, "cpucycle": 0.47},
+{"id": "2", "service": 0.67, "cpucycle": 0.81},
+{"id": "3", "service": 0.38, "cpucycle": 0.16},
+{"id": "4", "service": 0.81, "cpucycle": 0.64},
+{"id": "5", "service": 0.49, "cpucycle": 0.93}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.21},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.32}
+]
+},
+"j_00078": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.53, "cpucycle": 0.74},
+{"id": "2", "service": 0.23, "cpucycle": 0.38},
+{"id": "3", "service": 0.76, "cpucycle": 0.87},
+{"id": "4", "service": 0.35, "cpucycle": 0.18},
+{"id": "5", "service": 0.91, "cpucycle": 0.58},
+{"id": "6", "service": 0.43, "cpucycle": 0.43}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.18},
+{"source": "0", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.29},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.22},
+{"source": "4", "target": "5", "datalength": 0.17},
+{"source": "5", "target": "6", "datalength": 0.39}
+]
+},
+"j_00079": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.21, "cpucycle": 0.53},
+{"id": "2", "service": 0.69, "cpucycle": 0.27},
+{"id": "3", "service": 0.44, "cpucycle": 0.82},
+{"id": "4", "service": 0.87, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.31},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "2", "target": "3", "datalength": 0.23},
+{"source": "3", "target": "4", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.68}
+]
+},
+"j_00080": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.31, "cpucycle": 0.47},
+{"id": "2", "service": 0.77, "cpucycle": 0.83},
+{"id": "3", "service": 0.23, "cpucycle": 0.16},
+{"id": "4", "service": 0.66, "cpucycle": 0.68},
+{"id": "5", "service": 0.88, "cpucycle": 0.36}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.23},
+{"source": "1", "target": "2", "datalength": 0.46},
+{"source": "1", "target": "3", "datalength": 0.17},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.26}
+]
+},
+"j_00081": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.43, "cpucycle": 0.61},
+{"id": "2", "service": 0.17, "cpucycle": 0.28},
+{"id": "3", "service": 0.82, "cpucycle": 0.88},
+{"id": "4", "service": 0.27, "cpucycle": 0.52}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.25},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "2", "target": "3", "datalength": 0.57},
+{"source": "3", "target": "4", "datalength": 0.18}
+]
+},
+"j_00082": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.15, "cpucycle": 0.43},
+{"id": "2", "service": 0.62, "cpucycle": 0.76},
+{"id": "3", "service": 0.37, "cpucycle": 0.14},
+{"id": "4", "service": 0.83, "cpucycle": 0.67},
+{"id": "5", "service": 0.45, "cpucycle": 0.32},
+{"id": "6", "service": 0.92, "cpucycle": 0.86}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "5", "datalength": 0.37},
+{"source": "4", "target": "5", "datalength": 0.23},
+{"source": "5", "target": "6", "datalength": 0.44}
+]
+},
+"j_00083": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.55, "cpucycle": 0.72},
+{"id": "2", "service": 0.23, "cpucycle": 0.37},
+{"id": "3", "service": 0.84, "cpucycle": 0.65},
+{"id": "4", "service": 0.39, "cpucycle": 0.18},
+{"id": "5", "service": 0.95, "cpucycle": 0.87}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.23}
+]
+},
+"j_00084": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.22, "cpucycle": 0.52},
+{"id": "2", "service": 0.71, "cpucycle": 0.31},
+{"id": "3", "service": 0.38, "cpucycle": 0.83},
+{"id": "4", "service": 0.86, "cpucycle": 0.43}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.36},
+{"source": "0", "target": "2", "datalength": 0.73}
+]
+},
+"j_00085": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.37, "cpucycle": 0.44},
+{"id": "2", "service": 0.82, "cpucycle": 0.77},
+{"id": "3", "service": 0.18, "cpucycle": 0.52},
+{"id": "4", "service": 0.65, "cpucycle": 0.23},
+{"id": "5", "service": 0.28, "cpucycle": 0.86},
+{"id": "6", "service": 0.9, "cpucycle": 0.48},
+{"id": "7", "service": 0.53, "cpucycle": 0.63}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.16},
+{"source": "0", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.58},
+{"source": "3", "target": "5", "datalength": 0.34},
+{"source": "4", "target": "5", "datalength": 0.22},
+{"source": "5", "target": "6", "datalength": 0.52},
+{"source": "6", "target": "7", "datalength": 0.18}
+]
+},
+"j_00086": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.46, "cpucycle": 0.65},
+{"id": "2", "service": 0.16, "cpucycle": 0.24},
+{"id": "3", "service": 0.74, "cpucycle": 0.82},
+{"id": "4", "service": 0.31, "cpucycle": 0.49}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.51},
+{"source": "2", "target": "3", "datalength": 0.17},
+{"source": "3", "target": "4", "datalength": 0.36}
+]
+},
+"j_00087": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.25, "cpucycle": 0.46},
+{"id": "2", "service": 0.66, "cpucycle": 0.82},
+{"id": "3", "service": 0.39, "cpucycle": 0.17},
+{"id": "4", "service": 0.82, "cpucycle": 0.63},
+{"id": "5", "service": 0.5, "cpucycle": 0.92}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.22},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "1", "target": "3", "datalength": 0.19},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.33}
+]
+},
+"j_00088": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.52, "cpucycle": 0.73},
+{"id": "2", "service": 0.22, "cpucycle": 0.37},
+{"id": "3", "service": 0.77, "cpucycle": 0.88},
+{"id": "4", "service": 0.36, "cpucycle": 0.18},
+{"id": "5", "service": 0.92, "cpucycle": 0.57},
+{"id": "6", "service": 0.44, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.5},
+{"source": "1", "target": "3", "datalength": 0.28},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.23},
+{"source": "4", "target": "5", "datalength": 0.17},
+{"source": "5", "target": "6", "datalength": 0.38}
+]
+},
+"j_00089": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.19, "cpucycle": 0.55},
+{"id": "2", "service": 0.7, "cpucycle": 0.28},
+{"id": "3", "service": 0.43, "cpucycle": 0.82},
+{"id": "4", "service": 0.87, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.32},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "2", "target": "3", "datalength": 0.23},
+{"source": "3", "target": "4", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.68}
+]
+},
+"j_00090": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.32, "cpucycle": 0.46},
+{"id": "2", "service": 0.76, "cpucycle": 0.84},
+{"id": "3", "service": 0.22, "cpucycle": 0.17},
+{"id": "4", "service": 0.67, "cpucycle": 0.68},
+{"id": "5", "service": 0.89, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.24},
+{"source": "1", "target": "2", "datalength": 0.45},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.64},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.25}
+]
+},
+"j_00091": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.42, "cpucycle": 0.62},
+{"id": "2", "service": 0.18, "cpucycle": 0.28},
+{"id": "3", "service": 0.81, "cpucycle": 0.87},
+{"id": "4", "service": 0.28, "cpucycle": 0.53}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.26},
+{"source": "1", "target": "2", "datalength": 0.43},
+{"source": "2", "target": "3", "datalength": 0.56},
+{"source": "3", "target": "4", "datalength": 0.17}
+]
+},
+"j_00092": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.16, "cpucycle": 0.44},
+{"id": "2", "service": 0.63, "cpucycle": 0.77},
+{"id": "3", "service": 0.36, "cpucycle": 0.15},
+{"id": "4", "service": 0.84, "cpucycle": 0.66},
+{"id": "5", "service": 0.46, "cpucycle": 0.33},
+{"id": "6", "service": 0.91, "cpucycle": 0.86}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.47},
+{"source": "1", "target": "3", "datalength": 0.33},
+{"source": "2", "target": "4", "datalength": 0.61},
+{"source": "3", "target": "5", "datalength": 0.36},
+{"source": "4", "target": "5", "datalength": 0.24},
+{"source": "5", "target": "6", "datalength": 0.43}
+]
+},
+"j_00093": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.54, "cpucycle": 0.73},
+{"id": "2", "service": 0.22, "cpucycle": 0.36},
+{"id": "3", "service": 0.83, "cpucycle": 0.66},
+{"id": "4", "service": 0.38, "cpucycle": 0.19},
+{"id": "5", "service": 0.94, "cpucycle": 0.88}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "1", "target": "3", "datalength": 0.22},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.31},
+{"source": "4", "target": "5", "datalength": 0.24}
+]
+},
+"j_00094": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.22, "cpucycle": 0.51},
+{"id": "2", "service": 0.69, "cpucycle": 0.31},
+{"id": "3", "service": 0.37, "cpucycle": 0.84},
+{"id": "4", "service": 0.85, "cpucycle": 0.42}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.27},
+{"source": "1", "target": "2", "datalength": 0.47},
+{"source": "2", "target": "3", "datalength": 0.18},
+{"source": "3", "target": "4", "datalength": 0.36},
+{"source": "0", "target": "2", "datalength": 0.74}
+]
+},
+"j_00095": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.38, "cpucycle": 0.45},
+{"id": "2", "service": 0.81, "cpucycle": 0.76},
+{"id": "3", "service": 0.17, "cpucycle": 0.53},
+{"id": "4", "service": 0.66, "cpucycle": 0.24},
+{"id": "5", "service": 0.27, "cpucycle": 0.85},
+{"id": "6", "service": 0.89, "cpucycle": 0.48},
+{"id": "7", "service": 0.54, "cpucycle": 0.63}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.17},
+{"source": "0", "target": "2", "datalength": 0.48},
+{"source": "1", "target": "3", "datalength": 0.32},
+{"source": "2", "target": "4", "datalength": 0.57},
+{"source": "3", "target": "5", "datalength": 0.35},
+{"source": "4", "target": "5", "datalength": 0.21},
+{"source": "5", "target": "6", "datalength": 0.53},
+{"source": "6", "target": "7", "datalength": 0.18}
+]
+},
+"j_00096": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.45, "cpucycle": 0.66},
+{"id": "2", "service": 0.17, "cpucycle": 0.25},
+{"id": "3", "service": 0.75, "cpucycle": 0.81},
+{"id": "4", "service": 0.31, "cpucycle": 0.48}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.28},
+{"source": "1", "target": "2", "datalength": 0.49},
+{"source": "2", "target": "3", "datalength": 0.17},
+{"source": "3", "target": "4", "datalength": 0.35}
+]
+},
+"j_00097": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.26, "cpucycle": 0.47},
+{"id": "2", "service": 0.67, "cpucycle": 0.81},
+{"id": "3", "service": 0.38, "cpucycle": 0.16},
+{"id": "4", "service": 0.81, "cpucycle": 0.64},
+{"id": "5", "service": 0.49, "cpucycle": 0.93}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.21},
+{"source": "1", "target": "2", "datalength": 0.44},
+{"source": "1", "target": "3", "datalength": 0.18},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.29},
+{"source": "4", "target": "5", "datalength": 0.32}
+]
+},
+"j_00098": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.53, "cpucycle": 0.74},
+{"id": "2", "service": 0.23, "cpucycle": 0.38},
+{"id": "3", "service": 0.76, "cpucycle": 0.87},
+{"id": "4", "service": 0.35, "cpucycle": 0.18},
+{"id": "5", "service": 0.91, "cpucycle": 0.58},
+{"id": "6", "service": 0.43, "cpucycle": 0.43}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.18},
+{"source": "0", "target": "2", "datalength": 0.51},
+{"source": "1", "target": "3", "datalength": 0.29},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "5", "datalength": 0.22},
+{"source": "4", "target": "5", "datalength": 0.17},
+{"source": "5", "target": "6", "datalength": 0.39}
+]
+},
+"j_00099": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.21, "cpucycle": 0.53},
+{"id": "2", "service": 0.69, "cpucycle": 0.27},
+{"id": "3", "service": 0.44, "cpucycle": 0.82},
+{"id": "4", "service": 0.87, "cpucycle": 0.35}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.31},
+{"source": "1", "target": "2", "datalength": 0.52},
+{"source": "2", "target": "3", "datalength": 0.23},
+{"source": "3", "target": "4", "datalength": 0.15},
+{"source": "0", "target": "2", "datalength": 0.68}
+]
+},
+"j_00100": {
+"directed": true,
+"multigraph": false,
+"graph": {},
+"nodes": [
+{"id": "0", "service": 0, "cpucycle": 0},
+{"id": "1", "service": 0.31, "cpucycle": 0.47},
+{"id": "2", "service": 0.77, "cpucycle": 0.83},
+{"id": "3", "service": 0.23, "cpucycle": 0.16},
+{"id": "4", "service": 0.66, "cpucycle": 0.68},
+{"id": "5", "service": 0.88, "cpucycle": 0.36}
+],
+"links": [
+{"source": "0", "target": "1", "datalength": 0.23},
+{"source": "1", "target": "2", "datalength": 0.46},
+{"source": "1", "target": "3", "datalength": 0.17},
+{"source": "2", "target": "4", "datalength": 0.63},
+{"source": "3", "target": "4", "datalength": 0.28},
+{"source": "4", "target": "5", "datalength": 0.26}
+]
+}
+}

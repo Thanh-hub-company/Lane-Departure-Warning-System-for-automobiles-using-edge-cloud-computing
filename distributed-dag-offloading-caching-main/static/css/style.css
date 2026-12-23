@@ -1,0 +1,171 @@
+:root {
+  --bg: #070b14;
+  --panel: #0f172a;
+  --panel-2: #1e293b;
+  --border: #273449;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --green: #22c55e;
+  --orange: #f97316;
+  --red: #ef4444;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+body { background: var(--bg); color: var(--text); padding: 12px; }
+
+/* Top compact toolbar */
+.topbar {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 10px 14px; margin-bottom: 12px;
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+.brand h1 { font-size: 15px; font-weight: 700; color: var(--text); }
+.brand span { font-size: 11px; color: var(--muted); }
+
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ctrl-item { display: flex; align-items: center; gap: 5px; font-size: 11px; color: var(--muted); }
+select, input[type="number"] {
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 6px; padding: 4px 7px; font-size: 12px;
+}
+.btn {
+  padding: 6px 12px; border: none; border-radius: 7px; font-weight: 600; font-size: 12px;
+  cursor: pointer; color: #0f172a; background: var(--accent); transition: 0.15s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn.green { background: var(--green); }
+.btn.orange { background: var(--orange); color: #fff; }
+.btn.red { background: var(--red); color: #fff; }
+.btn.gray { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+
+/* Tesla Split Cockpit: Left = 3D Driving View (38%), Right = Main Workspace (62%) */
+.cockpit { display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 12px; align-items: stretch; }
+.card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
+  display: flex; flex-direction: column; min-width: 0;
+}
+
+/* Left Tesla Panel */
+.tesla-header {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;
+}
+.blinker-group { display: flex; gap: 6px; align-items: center; }
+.blink-btn {
+  padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.blink-btn.on { background: var(--green); color: #052e16; border-color: var(--green); }
+.drive-mode-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-bottom: 8px; }
+.mode-btn {
+  padding: 5px 6px; border-radius: 7px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--muted); font-size: 11px; font-weight: 700; cursor: pointer;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mode-btn.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+.mode-btn.door-active { background: var(--orange); color: #fff; border-color: var(--orange); }
+
+#teslaCanvas {
+  width: 100%; height: 430px; background: #060a12; border-radius: 10px;
+  border: 1px solid #1e293b; display: block;
+}
+.alert-strip {
+  margin-top: 10px; border-radius: 10px; padding: 10px 12px; border: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 8px; height: 96px; justify-content: space-between;
+}
+.alert-text-row { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#alertTitle { height: 18px; line-height: 18px; }
+#alertSub { height: 16px; line-height: 16px; }
+.alert-strip.safe { background: rgba(34, 197, 94, 0.12); border-color: rgba(34, 197, 94, 0.45); }
+.alert-strip.warn { background: rgba(249, 115, 22, 0.16); border-color: var(--orange); }
+.alert-strip.crit { background: rgba(239, 68, 68, 0.22); border-color: var(--red); }
+.dir-lights { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.dir-lamp {
+  text-align: center; padding: 6px 4px; border-radius: 7px; font-size: 11px; font-weight: 800;
+  background: #0b1220; color: #64748b; border: 1px solid #273449; transition: 0.15s;
+}
+.dir-lamp.active-warn {
+  background: rgba(249, 115, 22, 0.25); color: #fb923c; border-color: #f97316;
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.45);
+}
+.dir-lamp.active-crit {
+  background: rgba(239, 68, 68, 0.32); color: #fecaca; border-color: #ef4444;
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.65);
+}
+
+/* Right Workspace */
+.right-header {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;
+}
+.tab-group { display: flex; gap: 6px; }
+.tab-btn {
+  padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.tab-btn.active { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+
+.workspace-body { flex: 1; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+#mapCanvas {
+  width: 100%; height: 390px; background: #060a12; border-radius: 10px;
+  border: 1px solid #1e293b; display: none;
+}
+
+/* Camera Pane */
+#cameraPane { display: flex; flex-direction: column; gap: 10px; }
+.cam-toolbar { display: flex; gap: 8px; flex-wrap: nowrap; align-items: center; min-height: 32px; }
+#camStatus { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#alertTitle, #alertSub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cam-stage {
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 10px; align-items: stretch; height: 340px;
+}
+.cam-preview {
+  background: #060a12; border: 1px solid var(--border); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; height: 340px; min-width: 0;
+}
+.cam-preview img, .cam-preview video { width: 100%; height: 100%; object-fit: contain; }
+.cam-preview img { display: none; }
+.cam-placeholder { color: var(--muted); font-size: 13px; text-align: center; padding: 20px; }
+.cam-info {
+  background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px; font-size: 12px; line-height: 1.65; height: 340px; min-width: 0;
+  overflow-y: auto; overflow-x: hidden; word-break: break-word;
+}
+
+/* DAG & Metrics Pane */
+#dagPane { display: none; flex-direction: column; gap: 10px; }
+.dag-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.dag-node { background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 12px; }
+.dag-node .sname { font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+.dag-node .meta { color: var(--muted); font-size: 11px; line-height: 1.45; }
+
+/* Blackbox Critical Event Log */
+.log-panel {
+  background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+  padding: 10px 12px; display: flex; flex-direction: column; gap: 8px;
+}
+.log-header {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+  font-size: 12px;
+}
+.log-table-wrap { height: 150px; overflow: auto; border: 1px solid var(--border); border-radius: 7px; background: #090e1a; }
+.log-table { width: 100%; border-collapse: collapse; font-size: 11px; text-align: left; }
+.log-table th, .log-table td { padding: 5px 8px; border-bottom: 1px solid #1e293b; white-space: nowrap; }
+.log-table th { background: #0f172a; color: var(--muted); position: sticky; top: 0; font-weight: 600; }
+.badge-crit { color: #fecaca; background: rgba(239, 68, 68, 0.25); padding: 1px 6px; border-radius: 4px; font-weight: 700; }
+.badge-ok { color: #86efac; font-weight: 600; }
+.badge-late { color: #fca5a5; font-weight: 700; }
+
+/* Bottom compact KPI strip */
+.kpi-strip {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: auto;
+}
+.kpi { background: var(--panel-2); border: 1px solid var(--border); border-radius: 9px; padding: 9px 11px; min-width: 0; }
+.kpi .klabel { font-size: 11px; color: var(--muted); }
+.kpi .kval { font-size: 18px; font-weight: 700; margin-top: 2px; }
+
+@media (max-width: 1080px) {
+  .cockpit { grid-template-columns: 1fr; }
+  .cam-stage { grid-template-columns: 1fr; height: auto; }
+  .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+}

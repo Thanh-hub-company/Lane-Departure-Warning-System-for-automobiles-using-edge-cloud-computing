@@ -1,0 +1,192 @@
+{
+  "bs_00001": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "car"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.015},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.75},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.02},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.008}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.004},
+      {"source": "1", "target": "2", "datalength": 0.55},
+      {"source": "1", "target": "3", "datalength": 0.006},
+      {"source": "2", "target": "4", "datalength": 0.002},
+      {"source": "3", "target": "4", "datalength": 0.002}
+    ]
+  },
+  "bs_00002": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "motorbike"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.012},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.6},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.018},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.006}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.003},
+      {"source": "1", "target": "2", "datalength": 0.35},
+      {"source": "1", "target": "3", "datalength": 0.005},
+      {"source": "2", "target": "4", "datalength": 0.002},
+      {"source": "3", "target": "4", "datalength": 0.001}
+    ]
+  },
+  "bs_00003": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "bicycle"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.01},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.5},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.015},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.005}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.002},
+      {"source": "1", "target": "2", "datalength": 0.25},
+      {"source": "1", "target": "3", "datalength": 0.004},
+      {"source": "2", "target": "4", "datalength": 0.001},
+      {"source": "3", "target": "4", "datalength": 0.001}
+    ]
+  },
+  "bs_00004": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "three_wheeler"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.018},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.85},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.025},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.009}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.005},
+      {"source": "1", "target": "2", "datalength": 0.78},
+      {"source": "1", "target": "3", "datalength": 0.008},
+      {"source": "2", "target": "4", "datalength": 0.003},
+      {"source": "3", "target": "4", "datalength": 0.002}
+    ]
+  },
+  "bs_00005": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "car_high_res"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.022},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.98},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.028},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.011}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.007},
+      {"source": "1", "target": "2", "datalength": 0.95},
+      {"source": "1", "target": "3", "datalength": 0.009},
+      {"source": "2", "target": "4", "datalength": 0.004},
+      {"source": "3", "target": "4", "datalength": 0.003}
+    ]
+  },
+  "bs_00006": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "motorbike_night"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.016},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.72},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.022},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.008}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.004},
+      {"source": "1", "target": "2", "datalength": 0.48},
+      {"source": "1", "target": "3", "datalength": 0.007},
+      {"source": "2", "target": "4", "datalength": 0.002},
+      {"source": "3", "target": "4", "datalength": 0.002}
+    ]
+  },
+  "bs_00007": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "bicycle_rain"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.02},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.65},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.024},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.007}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.005},
+      {"source": "1", "target": "2", "datalength": 0.42},
+      {"source": "1", "target": "3", "datalength": 0.008},
+      {"source": "2", "target": "4", "datalength": 0.002},
+      {"source": "3", "target": "4", "datalength": 0.002}
+    ]
+  },
+  "bs_00008": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "three_wheeler_heavy"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.024},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.92},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.03},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.01}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.006},
+      {"source": "1", "target": "2", "datalength": 0.88},
+      {"source": "1", "target": "3", "datalength": 0.01},
+      {"source": "2", "target": "4", "datalength": 0.003},
+      {"source": "3", "target": "4", "datalength": 0.003}
+    ]
+  },
+  "bs_00009": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "car_compact"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.013},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.55},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.017},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.006}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.003},
+      {"source": "1", "target": "2", "datalength": 0.3},
+      {"source": "1", "target": "3", "datalength": 0.005},
+      {"source": "2", "target": "4", "datalength": 0.002},
+      {"source": "3", "target": "4", "datalength": 0.001}
+    ]
+  },
+  "bs_00010": {
+    "directed": true,
+    "multigraph": false,
+    "graph": {"scenario": "blind_spot_warning", "object": "motorbike_fast"},
+    "nodes": [
+      {"id": "0", "service": 0, "cpucycle": 0},
+      {"id": "1", "service": 1, "service_name": "S1_radar_motion_detect", "cpucycle": 0.014},
+      {"id": "2", "service": 2, "service_name": "S2_camera_object_recognition", "cpucycle": 0.68},
+      {"id": "3", "service": 3, "service_name": "S3_radar_size_measurement", "cpucycle": 0.021},
+      {"id": "4", "service": 4, "service_name": "S4_warning_decision", "cpucycle": 0.007}
+    ],
+    "links": [
+      {"source": "0", "target": "1", "datalength": 0.004},
+      {"source": "1", "target": "2", "datalength": 0.62},
+      {"source": "1", "target": "3", "datalength": 0.006},
+      {"source": "2", "target": "4", "datalength": 0.002},
+      {"source": "3", "target": "4", "datalength": 0.002}
+    ]
+  }
+}
